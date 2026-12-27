@@ -1,10 +1,10 @@
 # Rajesh Shrestha
 
-**Ph.D. researcher in Computer Science at Oregon State University · Generative AI, inverse problems, and optimization**
+**Ph.D. in Computer Science, Oregon State University · Generative AI, inverse problems, and optimization**
 
 [Website](https://rajeshshrestha.github.io/) · [Publications](https://rajeshshrestha.github.io/publications/) · [CV](https://rajeshshrestha.github.io/cv/) · [Google Scholar](https://scholar.google.com/citations?user=eKw31WkAAAAJ) · [LinkedIn](https://www.linkedin.com/in/rajesh-shrestha-434999152/) · [Email](mailto:rajesh.45npt@gmail.com)
 
-I develop generative models and optimization methods for learning and inference from noisy, incomplete, and quantized observations. I am advised by [Prof. Xiao Fu](https://web.engr.oregonstate.edu/~fuxia/) at Oregon State University, where I am pursuing a Ph.D. in Computer Science with a minor in Artificial Intelligence. **Expected graduation: December 2026.**
+I develop generative models and optimization methods for learning and inference from noisy, incomplete, and quantized observations. I earned my **Ph.D. in Computer Science** from Oregon State University in **December 2026**, with a minor in Artificial Intelligence. My doctoral advisor was [Prof. Xiao Fu](https://web.engr.oregonstate.edu/~fuxia/).
 
 Before my Ph.D., I spent approximately three years as a Machine Learning Engineer at Fusemachines, building production recommendation systems, document AI, speech recognition, and scalable ML pipelines. I supervised and mentored two ML engineers.
 
